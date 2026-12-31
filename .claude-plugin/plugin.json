@@ -1,6 +1,6 @@
 {
   "name": "collect-answers",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "수업용 웹앱에서 학생 답을 선생님 화면에 모으는 스킬. 서버 없이 QR과 링크로 걷거나, 방 코드로 저절로 모은다. 로그인과 이름은 받지 않는다.",
   "author": { "name": "닷커넥터(김진관)", "url": "https://github.com/tigerjk9" },
   "repository": "https://github.com/tigerjk9/collect-answers-skill",
