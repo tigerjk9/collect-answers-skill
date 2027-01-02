@@ -60,6 +60,8 @@ claude plugin install collect-answers@collect-answers-skill
 | "반 전체 투표가 교탁 화면에 바로 뜨게 해줘" | 여섯 자리 코드로 들어오는 방을 붙입니다 |
 | "선생님 화면에 답이 두 번씩 들어와" | 다시 낸 답을 알아보게 고칩니다 |
 
+처음 쓰는 분은 [사용 안내](skills/collect-answers/README.md)를 보세요. 두 길 가운데 고르는 법과 수업에서 쓰는 순서, 잘 안될 때 볼 것을 차례대로 적었습니다.
+
 지우려면 `claude plugin uninstall collect-answers@collect-answers-skill`을 실행합니다.
 
 ## 데모 열어 보기
